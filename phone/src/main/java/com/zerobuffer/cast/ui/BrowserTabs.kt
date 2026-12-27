@@ -152,7 +152,8 @@ class BrowserTab(
         webView?.desktopMode = desktopMode
     }
 
-    val displayTitle: String get() = if (isStartPage) "New tab" else page.title.ifBlank { page.url }
+    /** The name the video gets, too: looked up or given by hand when the page only says which site it is. */
+    val displayTitle: String get() = if (isStartPage) "New tab" else vm.library.titled(page.title, page.url).ifBlank { page.url }
 
     fun destroy() {
         webView?.let {

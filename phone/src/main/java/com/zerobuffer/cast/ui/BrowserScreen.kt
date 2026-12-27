@@ -236,7 +236,7 @@ private fun MenuSheet(vm: MainViewModel, tab: BrowserTab, bookmarked: Boolean, o
     }
     SheetFrame(onDismiss) {
         if (!tab.isStartPage) {
-            ActionRow(if (bookmarked) "Remove from favourites" else "Add to favourites", if (bookmarked) Glyph.StarFull else Glyph.Star) { act { vm.library.toggleBookmark(tab.page.url, tab.page.title) } }
+            ActionRow(if (bookmarked) "Remove from favourites" else "Add to favourites", if (bookmarked) Glyph.StarFull else Glyph.Star) { act { vm.library.toggleBookmark(tab.page.url, tab.displayTitle) } }
             ActionRow("Reload", Glyph.Reload) { act { tab.webView?.reload() } }
             if (tab.webView?.canGoForward() == true) ActionRow("Forward", Glyph.Forward) { act { tab.webView?.goForward() } }
             ActionRow("Find on page", Glyph.Search) { act(onFind) }
