@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The TV from the home screen's own icon, with a red play button. Kept inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M38,34H70A8,8 0,0 1,78 42V62A8,8 0,0 1,70 70H38A8,8 0,0 1,30 62V42A8,8 0,0 1,38 34Z"
+        android:strokeColor="#FFF4EEEA"
+        android:strokeWidth="4.6"
+        android:strokeLineJoin="round" />
+    <path android:strokeColor="#FFF4EEEA" android:strokeWidth="4.6" android:strokeLineCap="round" android:pathData="M45,79H63" />
+    <path android:fillColor="#FFF01410" android:strokeColor="#FFF01410" android:strokeWidth="3" android:strokeLineJoin="round" android:pathData="M49.5,44.500L62.500,52L49.500,59.500Z" />
+</vector>

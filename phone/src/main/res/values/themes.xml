@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat theme is required by the Cast MediaRouteButton; Compose draws everything else. -->
+    <style name="Theme.ZeroBuffer" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#F01410</item>
+        <item name="colorAccent">#F4EEEA</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.ZeroBuffer.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#000000</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.ZeroBuffer</item>
+    </style>
+</resources>

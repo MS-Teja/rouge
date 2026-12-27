@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rouge</string>
+    <string name="row_up_next">Up next</string>
+    <string name="row_continue">Continue</string>
+    <string name="card_minutes_left">%1$d min left</string>
+    <string name="shelf_untitled">Video</string>
+    <plurals name="shelf_videos">
+        <item quantity="one">%d video</item>
+        <item quantity="other">%d videos</item>
+    </plurals>
+</resources>
