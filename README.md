@@ -14,6 +14,15 @@ Two pieces:
 
 No TV app installed (e.g. at a friend's place)? Tap the **Cast** icon and the phone uses the TV's built-in Chromecast instead, with fewer formats supported.
 
+## Download
+
+Both apps are on the [releases page](https://github.com/MS-Teja/rouge/releases/latest):
+
+- **`Rouge-phone-2.0.apk`** for the phone: open it there and allow the install when Android asks.
+- **`Rouge-tv-2.0.apk`** for the TV: see [TCL / Google TV](#tcl--google-tv-one-time-setup) below, with this file in place of the one you'd build.
+
+They aren't on the Play Store, so Android may warn about an unknown developer.
+
 ## Features
 
 - **Browser that finds the video:**
@@ -198,3 +207,21 @@ curl localhost:8765/status
 - [ ] Save a playlist, watch one episode, carry on from the next one on the TV
 - [ ] Stop mid-movie, re-cast → "Resume from…" prompt; History shows progress
 - [ ] Ad shield count on a site with ads; toggle it off/on for that site
+
+## License
+
+Copyright (C) 2026 MS-Teja
+
+Rouge is free software under the [GNU General Public License v3.0](LICENSE): you may use, change and share it, as long as your version stays open under the same license. It comes without any warranty. As an additional permission, the phone app may be combined and shared with the Google Cast SDK.
+
+Rouge includes work by others:
+
+| What | Where | License |
+| --- | --- | --- |
+| [Jellyfin's FFmpeg decoder for Media3](https://github.com/jellyfin/jellyfin-androidx-media) | TV app | GPL-3.0 |
+| [StevenBlack/hosts](https://github.com/StevenBlack/hosts) ad and tracker list | phone app | [MIT](licenses/StevenBlack-hosts-MIT.txt) |
+| [Outfit](https://github.com/Outfitio/Outfit-Fonts) typeface | both apps | [SIL OFL 1.1](licenses/Outfit-OFL.txt) |
+| AndroidX, Media3, Jetpack Compose, Kotlin, Ktor, OkHttp | both apps | Apache 2.0 |
+| Google Cast SDK | phone app | [Android SDK License](https://developer.android.com/studio/terms) |
+
+Only cast videos you have the right to watch.
